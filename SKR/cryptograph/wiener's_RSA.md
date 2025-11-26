@@ -16,7 +16,7 @@ I use tool called [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool)
 first of all we need to install the tool and setup the vitual environment (recomended)
 
 ```
-apt install python3-virtualenv\
+apt install python3-virtualenv
 # or for other debian based distros
 apt install python3-venv
 virtualenv venv
